@@ -17,7 +17,7 @@ COPY . .
 
 RUN make go-build
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN <<-EOF
 	apk --no-cache update
